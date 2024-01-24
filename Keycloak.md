@@ -11,3 +11,5 @@ docker run --name keycloak_icrc -p 8080:8080 \
 ```
 
 What this will do is spin up a dev environment with the keycloak docker image, that loads all data from /opt/keycloak/data/import automatically. Since you mount your local folder there, all files from your local folder will be imported at start.
+
+Make sure, you change the path: `/path/to/keycloak/data` to a local path of your own where you place the files.
