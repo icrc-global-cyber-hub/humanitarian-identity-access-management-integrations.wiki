@@ -2,10 +2,12 @@ Basic Keycloak Setup:
 
 With docker, run an instance locally, that loads the realm at the start:
 
+```
 docker run --name keycloak_icrc -p 8080:8080 \
         -e KEYCLOAK_ADMIN=admin -e KEYCLOAK_ADMIN_PASSWORD=admin \
         -v /path/to/keycloak/data:/opt/keycloak/data/import \
         quay.io/keycloak/keycloak:latest \
         start-dev --import-realm
+```
 
 What this will do is spin up a dev environment with the keycloak docker image, that loads all data from /opt/keycloak/data/import automatically. Since you mount your local folder there, all files from your local folder will be imported at start.
