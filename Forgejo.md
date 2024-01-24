@@ -1,0 +1,1 @@
+https://s3lph.me/ldap-to-oidc-migration-1-forgejo.html
