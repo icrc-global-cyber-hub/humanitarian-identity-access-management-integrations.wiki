@@ -1,3 +1,10 @@
 Welcome to the humanitarian-identity-access-management-integrations wiki!
 
-TO BE USED FOR DOCUMENTATION
+# The List
+
+|Tool|Local Start | Local OAuth/OIDC Login with keycloak|
+|---|---|---|
+|Drupal | ok | ok |
+|Jitsi| ok | ok  |
+|Matrix| ok  | ok  |
+|Mattermost| ok  | ok  |
