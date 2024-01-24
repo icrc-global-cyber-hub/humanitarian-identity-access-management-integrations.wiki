@@ -1,4 +1,4 @@
-Basic Keycloak Setup:
+# Basic Keycloak Setup
 
 With docker, run an instance locally, that loads the realm at the start:
 
