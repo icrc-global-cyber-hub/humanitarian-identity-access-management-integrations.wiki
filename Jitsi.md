@@ -5,3 +5,29 @@ Integration exists in different ways, see [third party software](https://jitsi.g
 
 
 
+# What works (Christoph, BFSE)
+
+I did a successful integration with https://github.com/MarcelCoding/jitsi-openid
+I also tried a somewhat successful integration with jitsi-keycloak-adapter, but the project doesn't meet my standards of a usable software.
+```
+# Enable authentication
+ENABLE_AUTH=1
+ENABLE_GUESTS=0
+AUTH_TYPE=jwt
+JWT_APP_ID=my_jitsi_app_id
+JWT_APP_SECRET=my_jitsi_app_secret
+JWT_ACCEPTED_ISSUERS=jitsi
+JWT_ACCEPTED_AUDIENCES=jitsi
+TOKEN_AUTH_URL=http://192.168.0.47:9000/room/{room}
+
+...
+
+JITSI_SUB=my_jitsi_app_id
+JITSI_SECRET=my_jitsi_app_secret
+JITSI_URL=https://192.168.0.47:8443
+ISSUER_URL=http://192.168.0.47:8080/realms/Humanitarians
+BASE_URL=http://192.168.0.47:9000
+CLIENT_ID=jitsi
+CLIENT_SECRET=xxxx
+SKIP_PREJOIN_SCREEN=true
+```
