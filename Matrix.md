@@ -29,6 +29,8 @@ docker run -it --rm \
     matrixdotorg/synapse:latest generate
 ```
 
+After generating to config, you need to fix the permissions, so that you can actually write your files.
+
 ## Adjust homeserver.yaml
 ```
 # Configuration file for Synapse.
