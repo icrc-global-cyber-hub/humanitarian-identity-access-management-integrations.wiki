@@ -9,3 +9,4 @@ Welcome to the humanitarian-identity-access-management-integrations wiki!
 |Matrix| ok  | ok  |
 |Mattermost| ok  | ok  |
 |Discourse.org| ✅ | ❌ |
+|Drupal| ✅ | ❌ |
