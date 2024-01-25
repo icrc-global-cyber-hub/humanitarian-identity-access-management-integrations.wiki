@@ -47,6 +47,10 @@ cd /var/discourse
 
 ## Linking keycloak and Discourse
 These instructions were writting for **Keycloak version XX** and **Discourse version yy**.
+Original documention:
+- https://www.keycloak.org/getting-started/getting-started-docker
+- https://meta.discourse.org/t/discourse-openid-connect/103632
+- https://meta.discourse.org/t/install-plugins-in-discourse/19157
 
 Install Keycloak and Discourse using your preferred installation method.
 From now on, we'll consider the following:
@@ -105,6 +109,8 @@ cd /var/discourse
         - You can access the logs at `https://discourse.local/logs/`
     - **openid connect authorize scope**: `openid`
 5. Save all settings
-6. Try to connect log in using the user `myuser` with password `Password1234`
-7. Success!
+6. (optional) In case your keycloak is running in an internal host, you have to put this IP address in an allowlist.
+    - Go in the **Settings** under the **Security** category and add any relevant IP or CDIR block in the **allowed internal hosts**. E.g. `172.17.0.2` and `172.17.0.0/16`
+7. Try to connect log in using the user `myuser` with password `Password1234`
+8. Success!
 
