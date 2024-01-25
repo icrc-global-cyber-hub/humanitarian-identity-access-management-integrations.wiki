@@ -8,7 +8,10 @@ https://github.com/element-hq/synapse/blob/594842cf7fe4cb3afde4c613345d96019e700
 - Create a folder with all the files for matrix, lets call it `matrix`
 - Inside that folder create another folder called `files` which will be mounted as the data folder in the docker lateron which contains the configs, the certificates, etc.
 - Matrix server is called synapse (technological term) or homeserver and each homeserver has a name that CANNOT be changed lateron.
-  So if we develop locally, we need to make it something like `localhost:8008` (we will be using port 8008 in the example setup to not clash with other components)   
+  So if we develop locally, we need to make it something like `localhost:8008` (we will be using port 8008 in the example setup to not clash with other components)
+- Ensure that in the files, the IP addresses are correctly setup. It uses the IPs of your local machine.
+- We will configure synapse, so that it ignores all certificate checks. Obviously this is not to be used in production.
+- For production use we will probably use ansible and a setup like https://github.com/spantaleev/matrix-docker-ansible-deploy. This requires a host setup and letsencrypt etc.    
 
 ## Setup Keycloak with SSL
 See the Keycloak Wiki Page
