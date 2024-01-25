@@ -8,3 +8,4 @@ Welcome to the humanitarian-identity-access-management-integrations wiki!
 |Jitsi| ok | ok  |
 |Matrix| ok  | ok  |
 |Mattermost| ok  | ok  |
+|Discourse.org| ✅ | ❌ |
