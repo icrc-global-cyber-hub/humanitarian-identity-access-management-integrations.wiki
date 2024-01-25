@@ -4,7 +4,23 @@ Default Synapse compose file:
 https://github.com/element-hq/synapse/blob/594842cf7fe4cb3afde4c613345d96019e7006cb/contrib/docker/docker-compose.yml
 
 # Steps to reproduce
-## Generate config
+
+- Create a folder with all the files for matrix, lets call it `matrix`
+- Inside that folder create another folder called `files` which will be mounted as the data folder in the docker lateron which contains the configs, the certificates, etc.
+- Matrix server is called synapse (technological term) or homeserver and each homeserver has a name that CANNOT be changed lateron.
+  So if we develop locally, we need to make it something like `localhost:8008` (we will be using port 8008 in the example setup to not clash with other components)   
+
+## Setup Keycloak with SSL
+See the Keycloak Wiki Page
+
+## Generate a certificate for synapse
+
+```
+openssl req -newkey rsa:2048 -nodes \
+  -keyout files/localhost:8008.tls.key -x509 -days 3650 -out files/localhost:8008.tls.crt
+```
+
+## Generate config for the homeserver
 ```
 docker run -it --rm \
     -v /absolute/path/to/matrix/files:/data \
@@ -12,6 +28,7 @@ docker run -it --rm \
     -e SYNAPSE_REPORT_STATS=no \
     matrixdotorg/synapse:latest generate
 ```
+
 ## Adjust homeserver.yaml
 ```
 # Configuration file for Synapse.
